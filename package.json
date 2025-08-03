@@ -1,0 +1,18 @@
+{
+  "name": "threejs-journey-exercise",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "lil-gui": "^0.20.0",
+    "three": "^0.179.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.6",
+    "vite-plugin-restart": "^1.0.0"
+  }
+}
